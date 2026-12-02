@@ -1,9 +1,9 @@
 # Rendered by scripts/homebrew/render-cask.sh from a pre-release (dev, alpha,
-# beta, rc); do not edit the copy in the tap by hand. The placeholders are
-# 0.5.1-beta.4, fcab831e09838078cb2e8af0a44bd639e7dff821b1fb25afe85c86c06d2372eb, samsoir/xearthlayer.
+# beta, rc); do not edit the copy in the tap by hand: change
+# pkg/homebrew/xearthlayer-publish@prerelease.rb.tmpl instead.
 cask "xearthlayer-publish@prerelease" do
-  version "0.5.1-beta.4"
-  sha256 "fcab831e09838078cb2e8af0a44bd639e7dff821b1fb25afe85c86c06d2372eb"
+  version "0.5.1-rc.1"
+  sha256 "e63bc3d300f05a1b027b6baf41b31709024da2c2fbdae6322ceacda57c8919e9"
 
   url "https://github.com/samsoir/xearthlayer/releases/download/v#{version}/xearthlayer-publish-v#{version}-arm64-macos.tar.gz"
   name "XEarthLayer Publisher (pre-release)"
