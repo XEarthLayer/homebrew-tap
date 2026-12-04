@@ -1,8 +1,8 @@
 # Rendered by scripts/homebrew/render-cask.sh from a stable release; do not edit
 # the copy in the tap by hand: change pkg/homebrew/xearthlayer.rb.tmpl instead.
 cask "xearthlayer" do
-  version "0.5.0"
-  sha256 "372a54acc4a2bd41ebc3315d6102ecc0a2880ad0b9b8c4b8c6714bf2486e60c3"
+  version "0.5.1"
+  sha256 "bb97ec2ba7ab7a9ded18bb1fd1c2bf816b9701d1e0fa66e10bc60714a1d7cb30"
 
   url "https://github.com/samsoir/xearthlayer/releases/download/v#{version}/xearthlayer-v#{version}-arm64-macos.tar.gz"
   name "XEarthLayer"
@@ -17,7 +17,7 @@ cask "xearthlayer" do
   conflicts_with cask: "xearthlayer@prerelease"
   depends_on arch: :arm64
   depends_on cask: "macfuse"
-  depends_on macos: :monterey
+  depends_on macos: :sequoia
 
   binary "xearthlayer"
 
@@ -28,8 +28,9 @@ cask "xearthlayer" do
   ]
 
   caveats <<~EOS
-    macFUSE needs a one-time approval in System Settings, and on Apple Silicon
-    kernel extensions must first be allowed in Recovery. The steps are in
+    macFUSE (5.3.3 or later, on macOS 15.4 or later) must be turned on once:
+    System Settings > General > Login Items & Extensions > File System
+    Extensions, switch on "macFUSE (local)". The steps are in
       https://github.com/samsoir/xearthlayer/blob/main/docs/macos.md
     Then run `xearthlayer setup`.
   EOS
